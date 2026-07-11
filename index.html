@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Frontend + FastAPI</title>
+</head>
+
+<body>
+    <h1>Static Frontend</h1>
+    <button onclick="callBackend()">Click Me</button>
+    <p id="response"></p>
+
+    <script>
+        async function callBackend() {
+            const res = await fetch("http://127.0.0.1:8000/hello");
+            const data = await res.json();
+            document.getElementById("response").innerText = data.message;
+        }
+    </script>
+</body>
+
+</html>

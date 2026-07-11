@@ -1,1 +1,0 @@
-# Pravika-jadhav
