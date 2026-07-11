@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Order Confirmed</title>
+
+<style>
+
+body{
+background:#fff8f0;
+font-family:Arial;
+text-align:center;
+}
+
+
+.box{
+
+margin:100px auto;
+width:850px;
+background:white;
+padding:80px;
+border-radius:20px;
+box-shadow:0 0 80px gray;
+
+}
+
+
+h1{
+color:green;
+}
+
+
+button{
+
+background:#198754;
+color:white;
+padding:20px 20px;
+border:none;
+border-radius:10px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="box">
+
+
+<h1>✅ Your Order placed successfully</h1>
+
+<h2>Thank You ☕</h2>
+
+<p>Your order comformed.</p>
+
+
+<a href="{% url 'menu' %}">
+<button>
+Order More
+</button>
+</a>
+
+
+</div>
+
+
+</body>
+
+</html>
